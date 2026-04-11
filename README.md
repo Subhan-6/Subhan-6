@@ -12,5 +12,7 @@ n)
 
 ![Stats](https://github-readme-stats.vercel.app/api?username=Subhan-6&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Subhan-6&layout=compact&theme=tokyonight)
+![Streak](https://streak-stats.demolab.com/?user=Subhan-6&theme=tokyonight)
+
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Subhan-6&layout=compact&theme=tokyonight)
 
